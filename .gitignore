@@ -5,6 +5,10 @@ __pycache__/
 
 # Environment
 .env
+venv/
+sent_log.csv
+__pycache__/
+*.pyc
 
 # Logs
 sent_log.csv
